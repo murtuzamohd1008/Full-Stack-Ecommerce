@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+input:-webkit-autofill {
+  box-shadow: 0 0 0px 1000px white inset; /* or bg color you want */
+  -webkit-text-fill-color: #000;          /* text color */
+}
